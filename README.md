@@ -20,6 +20,8 @@ Install [ate47/atian-cod-tools](https://github.com/ate47/atian-cod-tools) to you
         hashindex: false
 ```
 
+On Linux runners `acts-linux.zip` is installed, otherwise `acts.zip` (Windows). While the latest release has no Linux build, `latest` uses `latest_build` on Linux.
+
 ## Options
 
 ### `version`
